@@ -30,21 +30,14 @@
 
 <img width="646" height="652" alt="Screenshot 2026-12-02 162043" src="https://github.com/user-attachments/assets/2818d0db-06e1-4469-b8fa-d16fe75a059f" />
 
-### Step 6.:- After completing all settings then click the Slice option and export the file in gcode format.
+
 
 <img width="1920" height="1080" alt="Screenshot 2026-12-02 162217" src="https://github.com/user-attachments/assets/9f24d8c7-cf47-48e8-b9c8-686d94190a68" />
 
 
-### Step 7.:- After generating the gcode format then follow the these instruction as shown in below figure.
-###   1.	Switch on the 3d printer.
-###   2.	Place your Pen drive in USB.
-###   3.	Clean the surface bed plate.
-###   4.	Load filament into the required extruder as per the requirement.
-###   5.	Wait until the nozzle & bed plate comes into the required temperature.
-###   6.	Close the doors of the 3d printer.
-###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
+Thus, To prototype the given part model design in 3D Printer
 
 ### Name:THANISHKA S
 ### Register Number: 26014076
